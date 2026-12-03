@@ -1,0 +1,6 @@
+{
+  "name": "physical-ai-platform-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for operating the Physical AI platform on OpenShift AI: datasets, fine-tuning, model and checkpoint deployment, platform routing, and catalog model specifications.",
+  "skills": "./skills/"
+}

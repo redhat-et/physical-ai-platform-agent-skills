@@ -1,0 +1,22 @@
+{
+  "name": "physical-ai-platform-skills",
+  "description": "Agent skills for operating the Physical AI platform on OpenShift AI: datasets, fine-tuning, model and checkpoint deployment, platform routing, and catalog model specifications.",
+  "version": "0.1.0",
+  "author": {
+    "name": "redhat-et"
+  },
+  "homepage": "https://github.com/redhat-et/physical-ai-platform-agent-skills",
+  "repository": "https://github.com/redhat-et/physical-ai-platform-agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "physical-ai",
+    "openshift-ai",
+    "datasets",
+    "fine-tuning",
+    "model-serving",
+    "kserve"
+  ],
+  "skills": [
+    "./skills"
+  ]
+}

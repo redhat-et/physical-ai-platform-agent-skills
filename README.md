@@ -55,3 +55,15 @@ symlinks by default, so edits show up immediately with no reinstall step:
 ```bash
 npx skills add /path/to/physical-ai-platform-agent-skills -a claude-code -y
 ```
+
+## Plugin manifests
+
+The repo also ships Claude Code (`.claude-plugin/plugin.json`) and Codex
+(`.codex-plugin/plugin.json`) plugin manifests so it can be listed in the
+[opendatahub-io skills registry](https://github.com/opendatahub-io/skills-registry);
+the registry entry itself lives upstream in that repo. Once merged:
+
+```bash
+claude plugin marketplace add opendatahub-io/skills-registry
+/plugin install physical-ai-platform-skills --marketplace opendatahub-io/skills-registry
+```
